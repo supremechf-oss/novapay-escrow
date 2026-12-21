@@ -1,0 +1,28 @@
+{
+  "name": "novapay-escrow",
+  "version": "0.1.0",
+  "scripts": {
+    "test": "anchor test",
+    "build": "anchor build",
+    "test:bankrun": "npx ts-mocha -p ./tsconfig.json -t 1000000 tests/bankrun-escrow.ts"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.31.1",
+    "@solana/spl-token": "^0.4.9",
+    "@solana/web3.js": "^1.98.0"
+  },
+  "devDependencies": {
+    "@solana/kit": "^6.10.0",
+    "@types/bn.js": "^5.1.0",
+    "@types/chai": "^4.3.0",
+    "@types/mocha": "^10.0.0",
+    "@types/node": "^20.0.0",
+    "chai": "^4.4.1",
+    "litesvm": "^1.6.4",
+    "mocha": "^10.7.0",
+    "ts-mocha": "^10.0.0",
+    "typescript": "^5.5.0"
+  },
+  "license": "Apache-2.0",
+  "description": "Open-source Solana escrow for safe social-media and marketplace purchases"
+}
